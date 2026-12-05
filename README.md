@@ -40,9 +40,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cnodejs%2Cjava%2Creact%2Candroid%2Capple%2Cpytorch%2Cdocker%2Cgit%2Clinux&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cnodejs%2Cjava%2Creact%2Candroid%2Capple%2Cpytorch%2Cdocker%2Cgit%2Clinux&theme=light" />
-    <img src="https://skillicons.dev/icons?i=py%2Cts%2Cnodejs%2Cjava%2Creact%2Candroid%2Capple%2Cpytorch%2Cdocker%2Cgit%2Clinux&theme=dark" alt="Tech Stack Icons" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cnodejs%2Cjava%2Creact%2Candroidstudio%2Capple%2Cpytorch%2Cdocker%2Cgit%2Clinux&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cnodejs%2Cjava%2Creact%2Candroidstudio%2Capple%2Cpytorch%2Cdocker%2Cgit%2Clinux&theme=light" />
+    <img src="https://skillicons.dev/icons?i=py%2Cts%2Cnodejs%2Cjava%2Creact%2Candroidstudio%2Capple%2Cpytorch%2Cdocker%2Cgit%2Clinux&theme=dark" alt="Tech Stack Icons" />
   </picture>
   <br />
   <samp>Agent (MCP / Loop / RAG) · ML (PyTorch / AI Security) · Mobile (Android / iOS / HarmonyOS) · Backend (Node.js / Python / Java)</samp>
