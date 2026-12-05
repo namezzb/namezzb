@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="136" viewBox="0 0 840 136" role="img" aria-labelledby="title">
+<title id="title">Facet tool-call path</title>
+<style>@media (prefers-reduced-motion:reduce){.trace-signal{display:none}}</style>
+<rect x="1" y="1" width="838" height="134" rx="10" fill="#0d1818" stroke="#3b5b50"/>
+<path d="M1 36h838M185 84h52m157 0h52m157 0h52" fill="none" stroke="#4d796e"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+  <text x="27" y="24" font-size="14" fill="#acd2c3">~ $ facet --trace</text>
+  <rect x="28" y="53" width="157" height="61" rx="6" fill="#112721" stroke="#497569"/><text x="41" y="78" fill="#e7f4ef" font-size="18" font-weight="700">Agent</text><text x="41" y="98" fill="#acc7bb" font-size="12">tool call</text> <rect x="237" y="53" width="157" height="61" rx="6" fill="#112721" stroke="#497569"/><text x="250" y="78" fill="#e7f4ef" font-size="18" font-weight="700">MCP / CLI</text><text x="250" y="98" fill="#acc7bb" font-size="12">tool interface</text> <rect x="446" y="53" width="157" height="61" rx="6" fill="#112721" stroke="#497569"/><text x="459" y="78" fill="#e7f4ef" font-size="18" font-weight="700">Facet</text><text x="459" y="98" fill="#acc7bb" font-size="12">plugin runtime</text> <rect x="655" y="53" width="157" height="61" rx="6" fill="#112721" stroke="#497569"/><text x="668" y="78" fill="#e7f4ef" font-size="18" font-weight="700">Device</text><text x="668" y="98" fill="#acc7bb" font-size="12">evidence</text>
+</g>
+<g class="trace-signal">
+  <circle r="4.6" fill="#a5f8ce" stroke="#3d9071">
+    <animateMotion path="M185 84H235 M394 84H444 M603 84H653" dur="3.15s" repeatCount="indefinite"/>
+  </circle>
+</g>
+</svg>

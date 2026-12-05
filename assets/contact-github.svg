@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="167" height="32" viewBox="0 0 167 32" role="img" aria-labelledby="title">
+<title id="title">GitHub: @namezzb</title>
+<style>@media (prefers-reduced-motion:reduce){.signal{display:none}}</style>
+<defs><clipPath id="edge"><rect x="1" y="1" width="165" height="30" rx="6"/></clipPath></defs>
+<g clip-path="url(#edge)">
+  <rect x="1" y="1" width="165" height="30" fill="#28604f"/>
+  <path d="M0 0h88v32H0z" fill="#152521"/>
+</g>
+<rect x="1" y="1" width="165" height="30" rx="6" fill="none" stroke="#4c7569"/>
+<g transform="translate(9 7) scale(.73)" fill="none" stroke="#b0e7d3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-5 6 5 6m8-12 5 6-5 6m-3-14-2 16"/></g>
+<text x="31" y="21" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#e8f5ef">GitHub</text>
+<text x="98" y="21" font-family="system-ui,sans-serif" font-size="12.6" font-weight="630" fill="#f0fbf7">@namezzb</text>
+<circle class="signal" cx="156" cy="10" r="2.1" fill="#b4f6de" opacity=".25"><animate attributeName="opacity" values=".25;1;.25" dur="3.1s" repeatCount="indefinite"/></circle>
+</svg>
