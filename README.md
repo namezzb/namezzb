@@ -9,11 +9,11 @@
       <br /><br />
       <img src="https://komarev.com/ghpvc/?username=namezzb&color=10b981&style=flat-square&label=VIEWS" alt="Profile Views" />
     </td>
-    <td valign="top">
+    <td width="630" valign="top">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1400&color=70E3B4&vCenter=true&width=540&height=36&lines=%7E%2Fnamezzb+%24+whoami+%E2%86%92+sailorZ;%7E%2Fnamezzb+%24+role+%E2%86%92+AI+Agents+%26+Cross-platform+Tools;%7E%2Fnamezzb+%24+now+%E2%86%92+Building+Facet+%26+Agent+Auditability" />
-        <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1400&color=0F766E&vCenter=true&width=540&height=36&lines=%7E%2Fnamezzb+%24+whoami+%E2%86%92+sailorZ;%7E%2Fnamezzb+%24+role+%E2%86%92+AI+Agents+%26+Cross-platform+Tools;%7E%2Fnamezzb+%24+now+%E2%86%92+Building+Facet+%26+Agent+Auditability" />
-        <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1400&color=0F766E&vCenter=true&width=540&height=36&lines=%7E%2Fnamezzb+%24+whoami+%E2%86%92+sailorZ;%7E%2Fnamezzb+%24+role+%E2%86%92+AI+Agents+%26+Cross-platform+Tools;%7E%2Fnamezzb+%24+now+%E2%86%92+Building+Facet+%26+Agent+Auditability" alt="~/namezzb $ whoami" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1400&color=70E3B4&vCenter=true&width=600&height=36&lines=%7E%2Fnamezzb+%24+whoami+%E2%86%92+sailorZ;%7E%2Fnamezzb+%24+role+%E2%86%92+AI+Agents+%26+Cross-platform+Tools;%7E%2Fnamezzb+%24+now+%E2%86%92+Building+Facet+%26+Agent+Auditability" />
+        <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1400&color=0F766E&vCenter=true&width=600&height=36&lines=%7E%2Fnamezzb+%24+whoami+%E2%86%92+sailorZ;%7E%2Fnamezzb+%24+role+%E2%86%92+AI+Agents+%26+Cross-platform+Tools;%7E%2Fnamezzb+%24+now+%E2%86%92+Building+Facet+%26+Agent+Auditability" />
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1400&color=0F766E&vCenter=true&width=600&height=36&lines=%7E%2Fnamezzb+%24+whoami+%E2%86%92+sailorZ;%7E%2Fnamezzb+%24+role+%E2%86%92+AI+Agents+%26+Cross-platform+Tools;%7E%2Fnamezzb+%24+now+%E2%86%92+Building+Facet+%26+Agent+Auditability" alt="~/namezzb $ whoami" />
       </picture>
       <br />
       <p>
@@ -40,9 +40,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,nodejs,java,react,android,apple,pytorch,docker,git,linux&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,nodejs,java,react,android,apple,pytorch,docker,git,linux&theme=light" />
-    <img src="https://skillicons.dev/icons?i=py,ts,nodejs,java,react,android,apple,pytorch,docker,git,linux&theme=dark" alt="Tech Stack Icons" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cnodejs%2Cjava%2Creact%2Candroid%2Capple%2Cpytorch%2Cdocker%2Cgit%2Clinux&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cnodejs%2Cjava%2Creact%2Candroid%2Capple%2Cpytorch%2Cdocker%2Cgit%2Clinux&theme=light" />
+    <img src="https://skillicons.dev/icons?i=py%2Cts%2Cnodejs%2Cjava%2Creact%2Candroid%2Capple%2Cpytorch%2Cdocker%2Cgit%2Clinux&theme=dark" alt="Tech Stack Icons" />
   </picture>
   <br />
   <samp>Agent (MCP / Loop / RAG) · ML (PyTorch / AI Security) · Mobile (Android / iOS / HarmonyOS) · Backend (Node.js / Python / Java)</samp>
@@ -87,9 +87,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=namezzb&background=0D1117&border=30363D&ring=70E3B4&fire=70E3B4&currStreakLabel=70E3B4&sideLabels=C9D1D9&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=8B949E" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=namezzb&background=FFFFFF&border=D0D7DE&ring=0F766E&fire=0F766E&currStreakLabel=0F766E&sideLabels=24292F&currStreakNum=1F2328&sideNums=1F2328&dates=57606A" />
-    <img height="175" src="https://streak-stats.demolab.com?user=namezzb&background=0D1117&border=30363D&ring=70E3B4&fire=70E3B4&currStreakLabel=70E3B4&sideLabels=C9D1D9&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=8B949E" alt="GitHub Streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=namezzb&background=0D1117&border=30363D&ring=70E3B4&fire=70E3B4&currStreakLabel=70E3B4&sideLabels=C9D1D9&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=8B949E&disable_animations=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=namezzb&background=FFFFFF&border=D0D7DE&ring=0F766E&fire=0F766E&currStreakLabel=0F766E&sideLabels=24292F&currStreakNum=1F2328&sideNums=1F2328&dates=57606A&disable_animations=true" />
+    <img height="175" src="https://streak-stats.demolab.com?user=namezzb&background=0D1117&border=30363D&ring=70E3B4&fire=70E3B4&currStreakLabel=70E3B4&sideLabels=C9D1D9&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=8B949E&disable_animations=true" alt="GitHub Streak" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=namezzb&theme=github_dark&utcOffset=8" />
