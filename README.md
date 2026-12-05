@@ -11,9 +11,9 @@
     </td>
     <td width="630" valign="top">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1400&color=70E3B4&vCenter=true&width=600&height=36&lines=%7E%2Fnamezzb+%24+whoami+%E2%86%92+sailorZ;%7E%2Fnamezzb+%24+role+%E2%86%92+AI+Agents+%26+Cross-platform+Tools;%7E%2Fnamezzb+%24+now+%E2%86%92+Building+Facet+%26+Agent+Auditability" />
-        <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1400&color=0F766E&vCenter=true&width=600&height=36&lines=%7E%2Fnamezzb+%24+whoami+%E2%86%92+sailorZ;%7E%2Fnamezzb+%24+role+%E2%86%92+AI+Agents+%26+Cross-platform+Tools;%7E%2Fnamezzb+%24+now+%E2%86%92+Building+Facet+%26+Agent+Auditability" />
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1400&color=0F766E&vCenter=true&width=600&height=36&lines=%7E%2Fnamezzb+%24+whoami+%E2%86%92+sailorZ;%7E%2Fnamezzb+%24+role+%E2%86%92+AI+Agents+%26+Cross-platform+Tools;%7E%2Fnamezzb+%24+now+%E2%86%92+Building+Facet+%26+Agent+Auditability" alt="~/namezzb $ whoami" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2800&pause=1400&color=70E3B4&vCenter=true&width=600&height=36&lines=%7E%2Fnamezzb+%24+whoami+%E2%86%92+sailorZ;%7E%2Fnamezzb+%24+role+%E2%86%92+AI+Agents+%26+Cross-platform+Tools;%7E%2Fnamezzb+%24+now+%E2%86%92+Building+Facet+%26+Agent+Auditability" />
+        <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2800&pause=1400&color=0F766E&vCenter=true&width=600&height=36&lines=%7E%2Fnamezzb+%24+whoami+%E2%86%92+sailorZ;%7E%2Fnamezzb+%24+role+%E2%86%92+AI+Agents+%26+Cross-platform+Tools;%7E%2Fnamezzb+%24+now+%E2%86%92+Building+Facet+%26+Agent+Auditability" />
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2800&pause=1400&color=0F766E&vCenter=true&width=600&height=36&lines=%7E%2Fnamezzb+%24+whoami+%E2%86%92+sailorZ;%7E%2Fnamezzb+%24+role+%E2%86%92+AI+Agents+%26+Cross-platform+Tools;%7E%2Fnamezzb+%24+now+%E2%86%92+Building+Facet+%26+Agent+Auditability" alt="~/namezzb $ whoami" />
       </picture>
       <br />
       <p>
